@@ -80,6 +80,7 @@ install_stage=(
     sddm
     man
     gedit
+    gnome-keyring
     github-desktop-bin
     pipewire
     pipewire-pulse
@@ -93,6 +94,7 @@ install_stage=(
     qbittorrent
     neofetch
     gnome-calculator
+    plasma-meta
 )
 
 for str in ${myArray[@]}; do

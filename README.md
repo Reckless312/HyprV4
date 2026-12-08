@@ -56,4 +56,5 @@ GPU Screen Recorder from FlatHub
 
 ```
 flatpak install flathub com.dec05eba.gpu_screen_recorder
+flatpak install flathub com.heroicgameslauncher.hgl
 ```

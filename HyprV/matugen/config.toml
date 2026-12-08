@@ -3,8 +3,7 @@
 [templates.waybar]
 input_path = '~/.config/HyprV/matugen/templates/waybar.css'
 output_path = '~/.config/HyprV/waybar/style/style.css'
-# Waybar only reads its stylesheet at start
-post_hook = '~/.config/HyprV/hyprv_util'
+# waybar reloads its stylesheet automatically ("reload_style_on_change": true)
 
 [templates.wofi]
 input_path = '~/.config/HyprV/matugen/templates/wofi.css'
